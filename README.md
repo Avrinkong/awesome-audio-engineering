@@ -58,6 +58,7 @@
 - [Music DSP](https://www.musicdsp.org/) – Collection of DSP algorithms for audio processing.
 - [DSPRelated](https://www.dsprelated.com/) – Community resources and articles on DSP theory and practice.
 - [FFTW](https://www.fftw.org/) – Fast Fourier Transform library used in audio analysis.
+- [PitchShiftLab](https://pitchshiftlab.com/) – Free browser-local WebAssembly pitch (±12 st, -31.77 ct 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) studio with Signalsmith Stretch AudioWorklet and local WAV/MP3 export.
 - [SoX](http://sox.sourceforge.net/) – Command-line audio processing utility supporting many formats.
 
 ## Audio Programming & Libraries
